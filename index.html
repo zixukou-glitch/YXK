@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>痛愈乐章 - 经期音乐疗愈空间</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="top-nav">
+    <div class="logo-area">
+      <div class="logo-mark">ღ</div>
+      <div class="logo-text">
+        <div class="logo-title">痛愈乐章</div>
+        <div class="logo-sub">经期情绪 & 身体舒缓音乐</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <button class="nav-link active" data-view="home">首页</button>
+      <button class="nav-link" data-view="collection">我的收藏</button>
+    </nav>
+  </header>
+
+  <!-- 背景装饰 -->
+  <div class="bg-bubble bg-bubble-1"></div>
+  <div class="bg-bubble bg-bubble-2"></div>
+  <div class="bg-bubble bg-bubble-3"></div>
+
+  <!-- 主内容区（单页应用） -->
+  <main id="app"></main>
+
+  <!-- 底部全局播放器 -->
+  <footer class="player-bar glass-card">
+    <div class="player-info">
+      <div id="player-title" class="player-title">当前未播放</div>
+      <div id="player-artist" class="player-artist">选择一首歌，让自己慢慢松下来</div>
+    </div>
+
+    <div class="player-controls">
+      <button id="btn-prev" class="icon-btn" title="上一曲">⏮</button>
+      <button id="btn-play" class="icon-btn main" title="播放/暂停">▶️</button>
+      <button id="btn-next" class="icon-btn" title="下一曲">⏭</button>
+    </div>
+
+    <div class="player-progress">
+      <span id="current-time" class="time-label">00:00</span>
+      <input type="range" id="progress" min="0" max="100" value="0" />
+      <span id="duration" class="time-label">00:00</span>
+    </div>
+
+    <div class="player-volume">
+      <span class="time-label">音量</span>
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="1" />
+    </div>
+
+    <!-- 实际播放用的 audio 元素 -->
+    <audio id="audio" preload="metadata"></audio>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
